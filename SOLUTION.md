@@ -1,1 +1,1 @@
-We had a deal: you wake me up, I don't throw you across the room — so why are we both failing?
+Listen, I set you, I bought you, I even gave you batteries — so why do you scream at me every morning like I owe you money?

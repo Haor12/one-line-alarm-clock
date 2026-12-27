@@ -1,3 +1,3 @@
-const entry = "We had a deal: you wake me up, I don't throw you across the room — so why are we both failing?";
-if (entry.includes("\n")) throw new Error("must be one line");
+const entry = "Listen, I set you, I bought you, I even gave you batteries — so why do you scream at me every morning like I owe you money?";
+if (entry.includes("\n")) throw new Error("entry must be one line");
 console.log(entry);
